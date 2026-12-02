@@ -692,5 +692,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Mantel Needs Fewer Objects and One Real Season",
+    "slug": "style-mantels-consoles-seasonal-elegance",
+    "meta_description": "A stylist's rules for dressing mantels and consoles through the year: a fixed base, one seasonal layer, and safer candle habits.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/36777519/pexels-photo-36777519.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nrf.com",
+      "nfpa.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 7.79% Mortgage Rate of 2023 Made Renovating the New Moving",
+    "slug": "2023-mortgage-rates-renovation-boom",
+    "meta_description": "When mortgage rates hit 7.79% in October 2023, homeowners stopped listing and started renovating. Here's what that did to how we style rooms.",
+    "date": "May 10, 2023",
+    "date_iso": "2023-05-10",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/5900806/pexels-photo-5900806.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "freddiemac.com",
+      "nar.realtor",
+      "jchs.harvard.edu"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
