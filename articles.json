@@ -746,5 +746,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Buying Ten Small Plants and Buy One Tall One",
+    "slug": "indoor-plants-elevated-interiors",
+    "meta_description": "Skip the windowsill clutter. Olivia Grant explains how to bring indoor plants into elevated interiors with scale, vessels and honest light.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/17023035/pexels-photo-17023035.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "ntrs.nasa.gov",
+      "aspca.org",
+      "biomedcentral.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
