@@ -816,5 +816,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Collected Home Takes Years, and That's the Point",
+    "slug": "building-a-collected-home-slowly",
+    "meta_description": "How to build a collected home: buy one anchor piece, wait six weeks, mix eras on purpose, and edit hard. A stylist's practical method.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/7602825/pexels-photo-7602825.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epa.gov",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
