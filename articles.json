@@ -871,5 +871,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Calmer Home Starts With Fewer Decisions, Not Fewer Things",
+    "slug": "slow-living-calmer-home-fewer-decisions",
+    "meta_description": "Slow living at home isn't about owning less. It's about cutting the small decisions each room forces on you. Here's what works, and what doesn't.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/4800186/pexels-photo-4800186.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jneurosci.org",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
