@@ -904,5 +904,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Scent Is the Layer Every Styled Room Is Missing",
+    "slug": "scent-atmosphere-part-of-room",
+    "meta_description": "A room that smells like nothing feels unfinished. Here's how a stylist plans scent and atmosphere as part of a room, one quiet note at a time.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/27975928/pexels-photo-27975928.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epa.gov",
+      "academic.oup.com",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
