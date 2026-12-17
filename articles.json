@@ -957,5 +957,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Living Room Rug Is Probably a Size Too Small",
+    "slug": "living-room-rug-size-fibre-placement",
+    "meta_description": "Choosing a living room rug that grounds the space comes down to size, fibre and placement. Here's what I've learned styling real rooms.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/36353347/pexels-photo-36353347.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epa.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The NAR Settlement Quietly Rewrote How Beautiful Homes Get Sold",
+    "slug": "nar-settlement-2024-styled-homes",
+    "meta_description": "The 2024 NAR settlement changed how buyer agents get paid, and it changed what a well-styled listing is worth. A decor editor's retrospective.",
+    "date": "September 07, 2024",
+    "date_iso": "2024-09-07",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/5002428/pexels-photo-5002428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nar.realtor",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
