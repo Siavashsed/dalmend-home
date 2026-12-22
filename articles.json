@@ -1012,5 +1012,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Entryway Needs a Lamp Before It Needs Fresh Flowers",
+    "slug": "luxury-entryway-styling-ideas",
+    "meta_description": "Entryway styling ideas for a luxury first impression: warm lamplight, one large mirror, a real rug and hidden storage. Skip the clutter.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Liesel Wolff",
+    "image": "https://images.pexels.com/photos/6758396/pexels-photo-6758396.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pnas.org",
+      "doi.org",
+      "nar.realtor"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
