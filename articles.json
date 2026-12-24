@@ -1030,5 +1030,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Gallery Wall Needs a Collector's Nerve, Not a Matching Set",
+    "slug": "collector-gallery-wall-without-matching-sets",
+    "meta_description": "Build a gallery wall like a collector: start with one piece you love, mix frames with intent, hang it low and leave room to grow.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/41531610/pexels-photo-41531610.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "canada.ca",
+      "tru-vue.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Zillow Quits Flipping Houses, and Your Living Room Should Care",
+    "slug": "zillow-offers-shutdown-2021",
+    "meta_description": "Zillow Offers is shutting down. What the November 2021 exit means for sellers, home prices and the rise of the fast, gray flip.",
+    "date": "November 11, 2021",
+    "date_iso": "2021-11-11",
+    "author": "Olivia Grant",
+    "image": "https://images.pexels.com/photos/35493895/pexels-photo-35493895.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "investors.zillowgroup.com",
+      "fhfa.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
