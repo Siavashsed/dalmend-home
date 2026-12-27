@@ -1083,5 +1083,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Seven Home Buys Worth Making Now, and a Dimmer Wins",
+    "slug": "seven-trending-home-products-ranked",
+    "meta_description": "Seven trending home products for December 2026, ranked by feel and usefulness, with who each one suits best. A humble dimmer takes first.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Ines Carvalho",
+    "image": "https://images.pexels.com/photos/4044809/pexels-photo-4044809.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "energy.gov",
+      "csa-iot.org",
+      "epa.gov",
+      "pubs.acs.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
