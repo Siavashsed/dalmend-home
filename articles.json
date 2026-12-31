@@ -1156,5 +1156,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Proportion and Negative Space Beat a Bigger Budget Every Time",
+    "slug": "proportion-negative-space-expensive-room",
+    "meta_description": "Proportion and negative space make a room look expensive. Here are the sofa, rug, art and empty-wall measurements I style by.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Nina Webb",
+    "image": "https://images.pexels.com/photos/7195864/pexels-photo-7195864.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "IKEA's $99 Sonos Speaker Is the Tech Decorators Needed",
+    "slug": "ikea-sonos-symfonisk-2019-decor-verdict",
+    "meta_description": "IKEA's Sonos SYMFONISK speaker arrived in August 2019 at $99. A decor editor on what it gets right, where it falls short and why it matters.",
+    "date": "April 17, 2019",
+    "date_iso": "2019-04-17",
+    "author": "Liesel Wolff",
+    "image": "https://images.pexels.com/photos/8942829/pexels-photo-8942829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sonos.com",
+      "ikea.com",
+      "nationalpublicmedia.com",
+      "nar.realtor"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
