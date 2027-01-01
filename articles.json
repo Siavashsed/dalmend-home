@@ -1192,5 +1192,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $90 Scented Candle Is Ruining Dinner by Candlelight",
+    "slug": "unscented-candlelight-quiet-luxury-home",
+    "meta_description": "Quiet luxury candlelight at home comes from unscented wax, low flames and dimmer lamps. Here's how a stylist sets it, and what to skip.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Ines Carvalho",
+    "image": "https://images.pexels.com/photos/6805394/pexels-photo-6805394.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "en.wikipedia.org",
+      "candles.org",
+      "nfpa.org",
+      "cpsc.gov",
+      "epa.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
